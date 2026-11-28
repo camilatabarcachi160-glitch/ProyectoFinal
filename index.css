@@ -1,0 +1,54 @@
+
+.container {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important; 
+  gap: 20px !important; 
+  max-width: 1200px !important; 
+  margin: 0 auto !important;
+  padding: 20px !important;
+}
+
+.card {
+  max-width: 100% !important; 
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover; 
+  
+}
+
+.icon{
+  border-radius: 50%;
+  border: black;
+  width: 3%;
+  height: 60px;
+
+  position: absolute;
+  top: 15px;    /* Distancia desde el borde superior */
+  right: 20px;   /
+}
+
+.d-flex{
+  position: initial;
+  top: 50px;
+}
+
+.btn-solid  {
+  width: 7%;
+  height: 10px;
+  
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+
+.saludo{
+  position: absolute;
+  top:80px;    /* Distancia desde el borde superior */
+  right: 5px; 
+
+}
