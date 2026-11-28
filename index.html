@@ -13,36 +13,71 @@
     <link href="index.css" rel="stylesheet">
 </head>
 
-</head>
 <body>
-  <div data-bs-theme="dark">
-  <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" aria-expanded="false">
-    Menu button
-  </button>
-  <div class="menu">
-    <a class="menu-item active" href="#">Notificaciones</a>
-    <a class="menu-item" href="#">Tipos de series/peliculas</a>
-    <a class="menu-item" href="#">Reseñas realizadas por el usuario</a>
-    <hr class="menu-divider">
-    <a class="menu-item" href="#">Salir de la cuenta</a>
-  </div>
+  <div class="menu-lateral">
+    <h5>Explorar</h5>
+
+    <p> Inicio</p>
+    <p> Tendencias</p>
+    <p> Películas</p>
+    <p> Series</p>
+    <p> Favoritos</p>
+
+    <hr>
+
+    <h5>Categorías</h5>
+
+    <p>Acción</p>
+    <p>Comedia</p>
+    <p>Terror</p>
+    <p>Drama</p>
+    <p>Anime</p>
+
+    <hr>
+
+    <p>🔔 Notificaciones</p>
+    <p>⚙️ Configuración</p>
+    <hr>
+<p>📝 Mis reseñas</p>
+<p onclick="cerrarSesion()">🚪 Cerrar sesión</p>
+</div>
+
+<h1 class="text-center fw-bold mt-3 mb-4" style="color: #e50914;">
+    Reseñas de Películas y Series
+</h1>
 
 <center>
 <form class="d-flex w-50" role="search">
 
 <div class="input-group">
 <input type="search" class="form-control" placeholder="Buscar...🔍">
-<button class="btn btn-primary" type="submit">Buscar</button>
+<button class="btn btn-primary" type="button">Buscar</button>
 </div>
 <img id="icon" src="https://i.pinimg.com/736x/a3/59/4f/a3594f3106c6b143fe0feabc44aec54a.jpg" class="icon">
 <br>
-<p class="saludo">Hola, Usuario!</p>
+<p class="saludo" id="saludo">Hola, Usuario!</p>
 </form>
 </center>
 
-<p><center>Bienvenido a la pagina de reseñas de peliculas y series!</center></p>
+<div class="text-center mt-4 mb-4">
+    <h2 class="fw-bold">Tu próxima historia empieza acá</h2>
+    <p>Descubrí películas y series, compartí tus opiniones y encontrá tu próxima favorita.</p>
+</div>
 <br>
 
+<div class="destacado">
+    <h5>PELÍCULA DESTACADA</h5>
+    <h1>Son como niños</h1>
+    <p>Comedia | 2010 | Familiar</p>
+    <h4>⭐ 4.5</h4>
+    <p>Cinco amigos de la infancia se reúnen para vivir un fin de semana inolvidable.</p>
+<button class="btn btn-danger">Ver reseña</button>
+</div>
+
+<div class="titulo-popular">
+    <h2>Lo más popular</h2>
+    <p>Las películas y series favoritas de nuestra comunidad.</p>
+</div>
     <div class="container">
       <section class="card">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4bg5vSrJbKmTiC2EPSnDtYuhJJfSRs8ArCeySvaFng&s=10" class="card-img-top" alt="...">
@@ -164,8 +199,36 @@
         </div>
       </section>
 
-
     </div>
+    <footer class="text-center mt-5 p-4">
+    <hr>
+
+    <h3 style="color: #e50914;">Reseñas de Películas y Series</h3>
+
+    <p>Tu espacio para descubrir películas y series.</p>
+
+    <div class="d-flex justify-content-center gap-4">
+        <a href="#" class="text-secondary">Términos y condiciones</a>
+        <a href="#" class="text-secondary">Privacidad</a>
+        <a href="#" class="text-secondary">Sobre nosotros</a>
+        <a href="#" class="text-secondary">Contacto</a>
+    </div>
+
+    <p class="text-secondary mt-4">
+        © 2026 Reseñas de Películas y Series. Todos los derechos reservados.
+    </p>
+</footer>
+    <script>
+    let usuario = localStorage.getItem("usuario");
+
+    if (usuario) {
+        document.getElementById("saludo").textContent = "Hola, " + usuario + "!";
+    }
+    function cerrarSesion() {
+    localStorage.removeItem("usuario");
+    window.location.assign("inicio.sesion.html");
+}
+</script>
 </body>
 </html>
 

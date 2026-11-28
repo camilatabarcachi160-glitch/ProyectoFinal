@@ -48,7 +48,47 @@
 
 .saludo{
   position: absolute;
-  top:80px;    /* Distancia desde el borde superior */
+  top:80px;   
   right: 5px; 
 
+}
+
+.destacado {
+    background-image: linear-gradient(to right, black, transparent), url("https://images.openai.com/static-rsc-4/y5yZ8o4SGnpaA85fCpmbhTcQeurixRDT2d6AxN1_-EwrZFr7dR9Q41Hp7Odx4vfWcMUZUIvsu1uCQMp4LIJMZ9EmcmIj3v5oL1JrbLSQvE7iLJ73kGAts-ppKoC5fsJ0J712csFR8aQkz_-ZFU1CJuH42N_dw7EkuYzenRRFXOLyyGDMF-Q5fLyCX4igow5r?purpose=fullsize");
+    background-size: cover;
+   background-position: center top;
+    padding: 40px;
+max-width: 1160px;
+margin: 30px auto;
+    border-radius: 15px;
+    color: white;
+}
+.menu-lateral {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 200px;
+    background-color: #151515;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+.menu-lateral h5 {
+    color: #e50914;
+}
+
+.menu-lateral p {
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.menu-lateral p:hover {
+    background-color: #303030;
+}
+.titulo-popular {
+    max-width: 1160px;
+    margin: 30px auto 0;
+    text-align: left;
 }

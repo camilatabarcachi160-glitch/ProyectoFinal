@@ -35,7 +35,7 @@
 
             if (usuario == localStorage.getItem("usuarioRegistrado") && clave != "") {
                 localStorage.setItem("usuario", usuario);
-                window.location.href = "principal.html";
+                window.location.href = "index.html";
             } else {
                 document.getElementById("mensaje").textContent = "Usuario o contraseña incorrectos. Por favor, inténtalo de nuevo.";
             }
