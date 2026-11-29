@@ -67,22 +67,15 @@ if (edad.value > 80) {
         return;
     }
 
-
- if (!usuario.value || !correo.value || !edad.value || !contraseña.value) {
-        document.getElementById('mensaje').textContent = 'Por favor, complete todos los campos.';
-        return;
-    }
- else if (usuario.value && correo.value && edad.value && contraseña.value) {
-    localStorage.setItem("usuarioRegistrado", usuario.value);
-
-    document.getElementById('mensaje').textContent = '¡Registro exitoso!';
-
-    window.location.assign("inicio.sesion.html");
-    }
+if (!usuario.value || !correo.value || !edad.value || !contraseña.value) {
+    document.getElementById('mensaje').textContent = 'Por favor, complete todos los campos.';
+    return;
 }
-);
-
-
+else {
+    localStorage.setItem("usuarioRegistrado", usuario.value);
+    window.location.assign("inicio.sesion.html");
+}
+});
 </script>
 </body>
 </html>
