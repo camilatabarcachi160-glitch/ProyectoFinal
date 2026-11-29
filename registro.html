@@ -19,21 +19,20 @@
 <form id="registroForm">
   <div>
   <label for="nombre" class="form-label">Ingrese su nombre de usuario:</label>
-  <input class="form-control" type="text" id="nombre" placeholder="ingrese su nombre de usuario" aria-label="Default input example">
+  <input class="form-control" type="text" id="nombre" placeholder="ingrese su nombre de usuario" >
   </div>
   <div>
   <label for="contraseña" class="form-label">Ingrese su contraseña:</label>
-  <input class="form-control mb-3" type="password" id="contraseña" placeholder="ingrese su contraseña" aria-label="Default input example">
+  <input class="form-control mb-3" type="password" id="contraseña" placeholder="ingrese su contraseña">
   </div>
-   <div class="form-field">
+   <div >
   <label for="gmail" class="form-label">Correo electrónico</label>
   <input class="form-control mb-3" type="email" class="form-control" id="gmail" placeholder="name@example.com">
   </div> 
-   
   
   <div>
   <label for="edad" class="form-label">Ingrese su edad:</label>
-  <input class="form-control mb-3" type="number" id="edad" placeholder="ingrese su edad" aria-label="Default input example">
+  <input class="form-control mb-3" type="number" id="edad" placeholder="ingrese su edad" >
   </div>
 
   <br>
@@ -50,12 +49,11 @@
     </div>
 </div>
 <script>
-  const usuario = document.getElementById("nombre");
-const correo = document.getElementById("gmail");
-const edad= document.getElementById("edad");
-const contraseña = document.getElementById("contraseña");
-const formulario = document.getElementById("registroForm");
-
+    const usuario = document.getElementById("nombre");
+    const correo = document.getElementById("gmail");
+    const edad= document.getElementById("edad");
+    const contraseña = document.getElementById("contraseña");
+    const formulario = document.getElementById("registroForm");
 
 document.getElementById('registroForm').addEventListener('submit', function(event) {
     event.preventDefault();
