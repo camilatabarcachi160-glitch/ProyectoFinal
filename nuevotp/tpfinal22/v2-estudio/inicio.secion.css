@@ -25,6 +25,3 @@ body {
 }
 
 
-.login .form-control::placeholder {
-    color: #aaa;
-}
