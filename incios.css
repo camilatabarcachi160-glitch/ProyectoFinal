@@ -17,11 +17,10 @@ body {
     color: white;
     border: 1px solid #555;
 }
+
 .login .form-control:focus {
     background: #303030;
     color: white;
     border-color: #e50914;
     box-shadow: none;
 }
-
-
