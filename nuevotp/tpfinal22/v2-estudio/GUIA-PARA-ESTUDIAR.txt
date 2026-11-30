@@ -1,0 +1,67 @@
+GUÍA PARA ESTUDIAR Y DEFENDER - VERSIÓN SIMPLE
+=============================================
+Solo para estudiar. No se entrega. Sin comentarios en el código, la explicación va acá.
+
+QUÉ ES BOOTSTRAP DE VERDAD Y QUÉ ES NUESTRO
+--------------------------------------------
+Bootstrap de verdad (está en getbootstrap.com, es pre-diseñado):
+- Botones: btn, btn-danger, btn-outline-light, btn-outline-danger
+- Cards: card, card-body, card-img-top, card-title, card-text
+- Carrusel: carousel, carousel-inner, carousel-item, carousel-control-prev/next
+- Collapse para el spoiler: collapse, data-bs-toggle="collapse", data-bs-target
+- Grilla: container, row, col-md-3, col-md-9
+- Navbar lateral: nav, nav-pills, flex-column, nav-link
+- Formularios: form-control, form-label
+- Espaciados: d-flex, justify-content-center, align-items-center, gap, mt, mb, p, text-center
+
+NO es Bootstrap, es nuestro (clases simples que inventamos nosotros):
+- menu, contenido, portada, portada-texto, etiqueta, puntaje-portada, info, poster, datos, seccion, video, resena, puntaje, estrellas, spoiler-caja, tarjetas, buscador, hola, popular, destacada
+- Antes la IA usaba nombres como btn-solid, container-cards, menu-lateral que SONABAN a Bootstrap pero NO existen. Por eso los cambiamos: btn-solid no existe, lo real es btn btn-danger.
+- Colores nuestros: fondo #141414, rojo #e50914, amarillo estrellas #f5c518
+- Portada con degradado: background: linear-gradient(...), url(...) - eso lo hicimos nosotros, Bootstrap no hace degradados sobre fotos.
+
+IMPORTANTE: Para que el carrusel y el collapse funcionen, hay que cargar el JavaScript de Bootstrap:
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+Sin ese script, el carrusel no se mueve y el spoiler no se abre. Eso NO es JavaScript nuestro, es el de la librería.
+
+CÓMO FUNCIONA TODO (sin JavaScript nuestro)
+--------------------------------------------
+1. registro.html e inicio.sesion.html: son <form action="...">. El form te manda a otra página solo, sin JavaScript. El required de HTML te obliga a completar.
+2. index.html: cada botón Ver reseña es un <a href="resena-nana.html">. El href es HTML puro, te manda a esa página.
+3. resena-nana.html, resena-arcane.html, resena-tlou.html: son 3 páginas fijas, cada una con su contenido escrito a mano. No hay una sola página que cambie con ?titulo=, porque eso necesitaba JavaScript. Por eso hay 3 archivos, uno por peli.
+4. Puntajes fijos: 4.9, 5.0, 5.0 escritos a mano, promedio según otras páginas de reseñas. No se calculan, no se guardan.
+5. Botones Favoritos / Marcar como vista: son solo decoración, <button type="button"> sin función. Si te preguntan, decí: quedaron como diseño, todavía no tienen funcionalidad.
+6. Únicos botones que sí hacen algo: Ver tráiler, que es un <a> a YouTube, y el spoiler de Nana, que es Collapse de Bootstrap.
+7. Spoiler de Nana: <button data-bs-toggle="collapse" data-bs-target="#spoilerNana"> abre y cierra un <div class="collapse" id="spoilerNana">. El abrir/cerrar lo hace Bootstrap, el diseño (fondo #333, padding) lo hicimos nosotros.
+
+Ñ - DÓNDE VA Y DÓNDE NO
+------------------------
+En el texto visible SÍ: Reseña, Niños, Año, Género, Opinión, Diseño.
+En clases y nombres de archivos NO: class="resena", archivo resena-nana.html (sin Ñ) para que el navegador no se rompa y el CSS lo tome bien.
+
+FRASES PARA DEFENDER
+---------------------
+- Mi parte son 3 páginas: Nana, Arcane y The Last of Us.
+- Usé Bootstrap para botones, cards, carrusel, collapse y grilla, porque ya viene hecho.
+- Usé CSS propio para el menú, la portada, los colores y el diseño, porque quería que se vea como yo quería, no como viene Bootstrap por defecto.
+- No escribí JavaScript, porque todo lo que necesitaba ya lo hace Bootstrap con el collapse y el carrusel.
+- El spoiler de Nana lo hice con Collapse de Bootstrap: el botón tiene data-bs-toggle="collapse" y abre el div con ese id.
+- Los botones Ver reseña son links <a href>, HTML puro.
+- Los puntajes son fijos, promedio de otras páginas, no se guardan.
+- Los botones Favoritos quedaron como decoración, todavía sin funcionalidad.
+
+---
+ACTUALIZACIÓN - RESEÑAS ENVIADAS Y BOTÓN ENVIAR
+----------------------------------------------
+- Las 3 páginas tienen 2 apartados: Reseñas enviadas y Dejá tu reseña.
+- Nana: en Reseñas enviadas está su única reseña, con el spoiler adentro de la misma card con Collapse de Bootstrap.
+- Arcane y TLOU: en Reseñas enviadas dice que todavía no hay reseñas enviadas.
+- Dejá tu reseña: tiene un textarea donde SÍ se puede escribir, y un botón Enviar reseña que NO envía.
+- Por qué no envía sin JavaScript: el botón es <button type="button">, no type="submit", y no está adentro de un <form action>. Si fuera submit o estuviera en un form, intentaría enviar. Así, podés escribir pero no se manda.
+- Frase para defender: "El botón quedó como decoración, todavía no tiene funcionalidad para enviar, por eso es type button".
+
+ACTUALIZACIÓN - INDEX CON TODAS LAS PELÍCULAS
+--------------------------------------------
+- El index vuelve a tener las 12 películas y series del original: Stranger Things, Spider-Man: No Way Home, Danganronpa, Tokyo Revengers, Weak Hero, The Last of Us, Arcane, Nana, It: Capítulo Dos, Rebelde Way, The Walking Dead y Son como niños.
+- Solo 3 botones Ver reseña llevan a una página de verdad: Nana, Arcane y The Last of Us, porque mi parte son solo esas 3.
+- Los otros 9 botones Ver reseña son <button type="button">, solo decoración, porque esas páginas todavía no existen. Si te preguntan, decí eso.

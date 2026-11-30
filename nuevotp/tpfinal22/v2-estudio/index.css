@@ -1,0 +1,22 @@
+body { background: #141414; color: white; font-family: Arial, sans-serif; }
+.menu { width: 240px; height: 100vh; background: #080808; position: fixed; left: 0; top: 0; padding: 25px 20px; overflow-y: auto; flex-wrap: nowrap; flex-direction: column; }
+.menu .nav-link { white-space: nowrap; display: block; width: 100%; }
+.menu h5 { color: #e50914; margin-bottom: 20px; }
+.menu a { color: #ccc; }
+.menu a:hover { background: #292929; color: white; }
+.contenido { margin-left: 240px; padding: 20px 35px; }
+.buscador { display: flex; align-items: center; justify-content: center; gap: 15px; flex-wrap: wrap; padding: 0 20px; }
+.buscador form { flex: 1; max-width: 600px; }
+.hola { margin: 0; }
+.destacada { background: linear-gradient(to right, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.85) 45%, rgba(0,0,0,0.35) 100%), url("https://i.pinimg.com/1200x/26/ce/1a/26ce1a36732e004f608fbbd03f1b061f.jpg"); background-size: cover; background-position: center 20%; padding: 45px; max-width: 1100px; margin: 30px auto; border-radius: 15px; min-height: 320px; display: flex; flex-direction: column; justify-content: center; }
+.tarjetas .card { background: #1e1e1e; color: white; border: none; border-radius: 12px; overflow: hidden; }
+.tarjetas .card-img-top { width: 100%; height: 200px; object-fit: cover; }
+.popular { max-width: 1100px; margin: 30px auto 0; padding: 0 20px; }
+footer h3 { color: #e50914; }
+@media (max-width: 768px) {
+  .menu { width: 100%; height: auto; position: relative; display: flex; flex-direction: row; flex-wrap: wrap; gap: 5px; padding: 12px; }
+  .menu h5, .menu hr { display: none; }
+  .menu .nav-link { width: auto; }
+  .contenido { margin-left: 0; padding: 15px; }
+  .destacada { padding: 25px; min-height: 280px; background-position: center; }
+}

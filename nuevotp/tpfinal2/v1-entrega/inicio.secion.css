@@ -1,0 +1,12 @@
+body {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("FTO.png");
+    background-size: cover;
+    background-position: center;
+}
+.login {
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 40px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+}
