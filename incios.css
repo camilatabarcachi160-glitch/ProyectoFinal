@@ -24,3 +24,12 @@ body {
     border-color: #e50914;
     box-shadow: none;
 }
+
+.login .form-label {
+    display: block;
+    text-align: left;
+}
+
+.login .form-control::placeholder {
+    color: #aaa;
+}
